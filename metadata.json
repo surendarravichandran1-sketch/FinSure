@@ -1,0 +1,7 @@
+{
+  "name": "FinSure",
+  "description": "A high-performance fintech SaaS for bank statement OCR, transaction analysis, and financial intelligence.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
